@@ -1,0 +1,518 @@
+/*Colors are: 
+    Red, #
+    Black, #
+    Grey, #
+    Bisque, #
+    Beige, #
+    LightGreen, #
+
+*/
+@import url('https://fonts.googleapis.com/css2?family=Tac+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Universal Styles */
+*{
+    font-family: 'Poppins', 'sans-serif';
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+} 
+
+
+/* Header Styles */
+header {
+    background-color: rgb(242, 0, 0);
+    border-radius: 30px;
+    width: 100%;
+    /* Removed opacity: calc(75%); as it makes text/logo semi-transparent too, which is usually not desired */
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 5px 100px;
+}
+
+.logo {
+    text-decoration: none;
+    color: rgb(251, 244, 234);
+    font-family: "Tac One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 2.8em;
+    border-radius: 20px;
+    transition: 0.4s ease;
+}
+
+.logo:hover {
+    color: rgb(20, 20, 20);
+}
+
+/* Menu Toggle */
+.menu-toggle {
+    display: none; /* Hidden by default on desktop */
+    background: none;
+    border: none;
+    font-size: 2.2em; /* Larger size for easy tapping */
+    cursor: pointer;
+    color: rgb(255, 239, 220); /* Color matching your logo/nav text */
+    z-index: 1000; /* Ensure it's above everything */
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: color 0.3s ease-in-out;
+}
+
+.menu-toggle:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgba(255, 253, 253, 0.47);
+
+}
+
+
+/* Main Navigation (Desktop Styles) */
+.navigation {
+    /* Set display to flex for desktop layout */
+    display: flex;
+    align-items: center; /* Vertically center links */
+}
+
+.navigation a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 1.1em;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 20px;
+    transition: 0.5s ease; /* Corrected transition property */
+    display: inline-block; /* Ensure padding/hover area works */
+    margin: 0 5px; /* Spacing between links */
+}
+
+.navigation a:hover {
+    background-color: rgba(255, 253, 253, 0.47);
+    transform: scale(1.02);
+}
+
+/* Active state for navigation links (add this with JS) */
+.navigation a.active {
+    background-color: rgba(255, 253, 253, 0.47);
+}
+
+
+.main-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    margin-top: 20px;
+    background-color: rgb(242, 0, 0); /* Match header color */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.main-btn:hover {
+    background-color: rgb(255, 162, 0); /* Match hover color */
+    transform: translateY(-2px);
+}
+
+.social-icons {
+    margin-top: 30px;
+    padding-left: 10px; /* Align with text */
+}
+
+.social-icons a {
+    color: rgb(255, 244, 231);
+    font-size: 2.2em;
+    margin: 0 8px;
+    transition: color 0.3s ease-in-out;
+}
+
+.social-icons a:hover {
+    color: rgb(255, 162, 0);
+}
+
+/* Portfolio Section Styles */
+.info {
+    padding: 80px 100px;
+    background: url(/assets/programmer.jpeg) no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: left;
+}
+
+.info .title {
+    font-size: 2.5em;
+    color: #ff0000;
+    margin-bottom: 40px;
+}
+
+.info .content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.info .card {
+    border: 1px solid #ddd;
+    background-color: #fffdfdc8;
+    border-radius: 10px;
+    padding: 30px;
+    width: 800px;
+    transform: translateX(-110px);
+    height: auto;
+    min-height: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+    text-align: left;
+}
+
+
+.info .card .info h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.info .card .info p {
+    font-size: 1em;
+    color: #666;
+    line-height: 1.6; 
+    margin-right: 0;
+    width: 100%;
+}
+
+.experience {
+    padding: 80px 100px;
+    background: url(/assets/programmer2.jpeg);
+    background-position: center;
+    background-attachment: fixed;
+    text-align: right;
+}
+
+.experience .title {
+    font-size: 2.5em;
+    color: #ff0000;
+    margin-bottom: 40px;
+}
+
+.experience .content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.experience .card {
+    border: 1px solid #ddd;
+    background-color: #fffdfdc8;
+    border-radius: 10px;
+    padding: 30px;
+    width: 800px;
+    transform: translateX(390px);
+    height: auto; /* Changed from fixed height to auto */
+    min-height: 300px; /* Minimum height */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+    text-align: right;
+    justify-content: right;
+    
+}
+
+
+.experience .card .experience h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 15px;}
+
+.experience .card .experience p {
+    font-size: 1em;
+    color: #666;
+    line-height: 1.6;
+    margin-right: 0;
+    width: 100%; 
+}
+
+/* Certifications Section Styles */
+.certifications {
+    padding: 80px 100px;
+    background: url(/assets/iti\ certificate.jpeg) no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: left;
+}
+
+.certifications .title {
+    font-size: 2.5em;
+    color: #ff0000;
+    margin-bottom: 40px;
+}
+
+.certifications .content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 30px;
+}
+
+.certifications .card {
+    border: 1px solid #ddd;
+    background-color: #fffdfdc8;
+    border-radius: 10px;
+    padding: 30px;
+    width: 800px;
+    transform: translateX(-110px);
+    height: auto;
+    min-height: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+    text-align: left;
+    
+}
+
+
+.certifications .card .info h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 15px; 
+}
+
+.certifications .card .info p {
+    font-size: 1em;
+    color: #666;
+    line-height: 1.6; 
+    margin-right: 0; 
+    width: 100%;
+}
+
+
+/* Footer Styles */
+.footer {
+    background-color: rgb(242, 0, 0); /* Match header color */
+    color: rgb(255, 244, 231);
+    padding: 20px 100px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.footer .social-icons {
+    margin: 0; /* Override default margin from previous social-icons */
+}
+
+.footer .social-icons a {
+    color: rgb(255, 244, 231);
+    font-size: 1.5em; /* Smaller icons for footer */
+    margin: 0 5px;
+}
+
+
+
+
+/* --- Media Queries for Responsiveness --- */
+
+/* Tablet and smaller desktop screens */
+@media (max-width: 768px) {
+    header {
+        padding: 10px 20px;
+        flex-wrap: wrap;
+        border-radius: 0;
+        margin-top: 0;
+    }
+
+    .logo {
+        font-size: 2.2em;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: rgb(242, 0, 0);
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        z-index: 98;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+        transition: max-height 0.4s ease-out, opacity 0.4s ease-out;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navigation.menu-open {
+        display: flex;
+        max-height: 300px;
+        opacity: 1;
+    }
+
+    .navigation a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 15px 0;
+        border-radius: 0;
+        margin: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .navigation a:last-child {
+        border-bottom: none;
+    }
+    
+    /* Info Section */
+    .info {
+        padding: 50px 30px;
+        background-attachment: scroll;
+    }
+    
+    .info .card {
+        width: 100%;
+        transform: none;
+        margin: 0 auto;
+    }
+
+    /* Experience Section */
+    .experience {
+        padding: 50px 30px;
+    }
+    
+    .experience .card {
+        width: 100%;
+        transform: none;
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    /* Certifications Section */
+    .certifications {
+        padding: 50px 30px;
+        background-attachment: scroll;
+    }
+    
+    .certifications .card {
+        width: 100%;
+        transform: none;
+        margin: 0 auto;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 15px 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer p {
+        margin-bottom: 10px;
+    }
+}
+
+/* Smaller phones */
+@media (max-width: 641px) {
+    body {
+        font-size: 14px;
+    }
+
+    header {
+        padding: 8px 15px;
+    }
+
+    .logo {
+        font-size: 1.8em;
+    }
+
+    .menu-toggle {
+        font-size: 2em;
+    }
+
+    /* Info Section */
+    .info {
+        padding: 40px 20px;
+    }
+    
+    .info .title {
+        font-size: 2em;
+    }
+
+    /* Experience Section */
+    .experience {
+        padding: 40px 20px;
+    }
+    
+    .experience .title {
+        font-size: 2em;
+    }
+
+    /* Certifications Section */
+    .certifications {
+        padding: 40px 20px;
+    }
+    
+    .certifications .title {
+        font-size: 2em;
+    }
+}
+
+/* Very small screens */
+@media (max-width: 480px) {
+    /* Info Section */
+    .info .card,
+    .experience .card,
+    .certifications .card {
+        padding: 20px;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 300px) {
+    body {
+        font-size: 12px;
+    }
+    
+    header {
+        padding: 5px 10px;
+    }
+    
+    .logo {
+        font-size: 1.5em;
+    }
+    
+    .menu-toggle {
+        font-size: 1.8em;
+    }
+
+    /* Info Section */
+    .info,
+    .experience,
+    .certifications {
+        padding: 30px 15px;
+    }
+    
+    .info .title,
+    .experience .title,
+    .certifications .title {
+        font-size: 1.8em;
+    }
+    
+    .info .card,
+    .experience .card,
+    .certifications .card {
+        padding: 15px;
+    }
+}

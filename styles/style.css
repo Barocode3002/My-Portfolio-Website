@@ -1,0 +1,654 @@
+/*Colors are: 
+    Red, #
+    Black, #
+    Grey, #
+    Bisque, #
+    Beige, #
+    LightGreen, #
+*/
+@import url('https://fonts.googleapis.com/css2?family=Tac+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* Universal Styles */
+*{
+    font-family: 'Poppins', 'sans-serif';
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+} 
+
+/* Global Animations */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.05);
+        opacity: 0.8;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+
+/* Typing text style for JavaScript animation */
+.typing-text-js {
+    font-weight: bold;
+    display: inline-block;
+    position: relative;
+    
+}
+
+/* Blinking caret for JavaScript typing animation */
+.typing-text-js::after {
+    content: '';
+    position: absolute;
+    right: -0.05em;
+    top: 0;
+    bottom: 0;
+    width: .10em;
+    background-color: rgb(228, 7, 7); 
+    animation: blink-caret-js .75s step-end infinite;
+    display: inline-block; 
+}
+
+/* Keyframes for the blinking caret for JS animation */
+@keyframes blink-caret-js {
+    from, to { background-color: transparent }
+    50% { background-color: rgb(228, 7, 7); } 
+}
+
+
+/* Header Styles */
+header {
+    background-color: rgb(242, 0, 0);
+    border-radius: 30px;
+    width: 100%;
+    position: fixed;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding: 5px 100px;
+}
+
+.logo {
+    text-decoration: none;
+    color: rgb(251, 244, 234);
+    font-family: "Tac One", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 2.8em;
+    border-radius: 20px;
+    transition: 0.4s ease;
+}
+
+.logo:hover {
+    color: rgb(20, 20, 20);
+}
+
+/* Hamburger Menu Toggle */
+.menu-toggle {
+    display: none; 
+    background: none;
+    border: none;
+    font-size: 2.2em; 
+    cursor: pointer;
+    color: rgb(255, 239, 220); 
+    z-index: 1000;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: color 0.3s ease-in-out;
+}
+
+.menu-toggle:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgba(255, 253, 253, 0.47);
+
+}
+
+
+/* Main Navigation (Desktop Styles) */
+.navigation {
+    display: flex;
+    align-items: center;
+}
+
+.navigation a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 1.1em;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 20px;
+    transition: 0.5s ease;
+    display: inline-block; 
+    margin: 0 5px;
+}
+
+.navigation a:hover {
+    background-color: rgba(255, 253, 253, 0.47);
+    transform: scale(1.02);
+}
+
+/* Active state for navigation links (add this with JS) */
+.navigation a.active {
+    background-color: rgba(255, 253, 253, 0.47);
+}
+
+
+/* Main Section Styles */
+.main-section {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 100px;
+    background: url(/assets/portfolio-website-back.png) no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+
+.main-section > div { 
+    max-width: 600px;
+}
+
+.main-section h2{
+    color: rgb(255, 244, 231);
+    font-size: 1.3em;
+    font-weight: 500;
+    letter-spacing: -1px;
+    padding: 10px 0; 
+}
+
+.main-section h2 span{
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: 600;
+    font-size: 3.4em;
+    letter-spacing: -6px;
+    color: bisque;
+    padding: 10px 0; 
+} 
+
+.main-section h3 { 
+    color: rgb(255, 244, 231);
+    font-size: 1.8em; 
+    font-weight: 400;
+    margin-top: 10px;
+    padding: 0 0 20px 0;
+}
+
+.main-btn {
+    display: inline-block;
+    padding: 10px 25px;
+    margin-top: 20px;
+    background-color: rgb(242, 0, 0);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background-color 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.main-btn:hover {
+    background-color: rgb(255, 162, 0);
+    transform: translateY(-2px);
+}
+
+.social-icons {
+    margin-top: 30px;
+    padding-left: 10px;
+}
+
+.social-icons a {
+    color: rgb(255, 244, 231);
+    font-size: 2.2em;
+    margin: 0 8px;
+    transition: color 0.3s ease-in-out;
+}
+
+.social-icons a:hover {
+    color: rgb(255, 162, 0);
+}
+
+/* About Section Styles */
+
+.about-section {
+    padding: 80px 100px;
+    background-color: #eeeded;
+    text-align: center;
+    border-color: red;
+}
+
+.about-section .title {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.about-section .content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.about-section .card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 30px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+    text-align: center;
+}
+
+.about-section .card:hover {
+    transform: translateY(-5px);
+}
+
+.about-section .card .icon {
+    font-size: 3em;
+    color: rgb(242, 0, 0); 
+    margin-bottom: 15px;
+}
+
+.about-section .card .icon i {
+    margin: 0 5px; 
+}
+
+.about-section .card .info h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.about-section .card .info p {
+    font-size: 1em;
+    color: #666;
+}
+
+
+
+/* Portfolio Section Styles */
+.portfolio-section {
+    padding: 80px 100px; 
+    background-color: #f8f8f8;
+    text-align: center;
+}
+
+.portfolio-section .title {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.portfolio-section .content {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 30px;
+}
+
+.portfolio-section .card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 30px;
+    width: 300px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+    text-align: center;
+}
+
+.portfolio-section .card:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-section .card .icon {
+    font-size: 3em;
+    color: rgb(242, 0, 0); 
+    margin-bottom: 15px;
+}
+
+.portfolio-section .card .icon i {
+    margin: 0 5px;
+}
+
+.portfolio-section .card .info h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.portfolio-section .card .info p {
+    font-size: 1em;
+    color: #666;
+}
+
+
+/* Contact Section Styles */
+.contact-section {
+    padding: 80px 100px; 
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+.contact-section .title {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.contact-section .content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.contact-section .card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 30px;
+    width: 350px; /* Wider cards for contact info */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+    text-align: center;
+}
+
+.contact-section .card:hover {
+    transform: translateY(-5px);
+}
+
+.contact-section .card .con-icon {
+    font-size: 3em;
+    color: rgb(242, 0, 0); 
+    margin-bottom: 15px;
+}
+
+.contact-section .card .con-info h3 {
+    font-size: 1.5em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.contact-section .card .con-info p {
+    font-size: 1em;
+    color: #666;
+}
+
+/* Footer Styles */
+.footer {
+    background-color: rgb(242, 0, 0); 
+    color: rgb(255, 244, 231);
+    padding: 20px 100px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; 
+}
+
+.footer p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.footer .social-icons {
+    margin: 0; /* Override default margin from previous social-icons */
+}
+
+.footer .social-icons a {
+    color: rgb(255, 244, 231);
+    font-size: 1.5em; /* Smaller icons for footer */
+    margin: 0 5px;
+}
+
+.footer .social-icons a:hover {
+    color: rgb(255, 162, 0);
+}
+
+
+
+/* --- Media Queries for Responsiveness --- */
+
+/* Tablet and smaller desktop screens (Hamburger menu appears) */
+@media (max-width: 768px) {
+    header {
+        padding: 10px 20px; /* Adjust padding for header */
+        flex-wrap: wrap; /* Allow items to wrap */
+        border-radius: 0; /* Remove border-radius on small screens */
+        margin-top: 0; /* Remove top margin */
+        /* position: fixed; is already set on desktop, keeps it fixed */
+    }
+
+    .logo {
+        font-size: 2.2em; /* Adjust logo size */
+    }
+
+    .menu-toggle {
+        display: block; /* Show the hamburger icon */
+    }
+
+    .navigation {
+        /* Mobile menu initial hidden state */
+        display: none; /* Hide navigation by default on mobile */
+        position: absolute;
+        top: 100%; /* Position below the header */
+        left: 0;
+        width: 100%;
+        background-color: rgb(242, 0, 0); /* Match header background */
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        z-index: 98; /* Below header, above main content */
+        overflow: hidden;
+
+        /* Animation properties for sliding down */
+        max-height: 0;
+        opacity: 0;
+        transition: max-height 0.4s ease-out, opacity 0.4s ease-out;
+        flex-direction: column; /* Stack links vertically when open */
+        align-items: center; /* Center items horizontally when open */
+    }
+
+    .navigation.menu-open {
+        display: flex; /* Show navigation when 'menu-open' class is applied */
+        max-height: 300px; /* A value large enough to contain all nav links */
+        opacity: 1;
+    }
+
+    .navigation a {
+        display: block; /* Make links take full width */
+        width: 100%; /* Full width */
+        text-align: center; /* Center text */
+        padding: 15px 0; /* More vertical padding for tapping */
+        border-radius: 0; /* No rounded corners for full-width items */
+        margin: 0; /* Remove horizontal margins */
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Separator line */
+    }
+
+    .navigation a:last-child {
+        border-bottom: none; /* No border on last item */
+    }
+    
+    /* Main section padding adjustment for fixed header */
+    .main-section {
+        padding-top: 80px; /* Add space for fixed header */
+        padding-left: 20px; /* Adjust left padding */
+        justify-content: center; /* Center content horizontally on smaller screens */
+        text-align: center;
+        min-height: auto; /* Allow height to adjust to content */
+    }
+
+    .main-section > div {
+        max-width: 100%; 
+        padding: 0 10px;
+    }
+
+    .main-section h2 {
+        font-size: 1.4em; 
+        padding: 5px 0;
+    }
+
+    .main-section h2 span {
+        font-size: 2.5em;
+        letter-spacing: -3px;
+        padding: 5px 0;
+    }
+
+    .main-section h3 {
+        font-size: 1.2em; 
+        padding-bottom: 15px;
+    }
+
+    .social-icons {
+        padding-left: 0; 
+    }
+
+    /* Adjust other sections for mobile */
+    .portfolio-section,
+    .contact-section {
+        padding: 50px 20px;
+    }
+
+    .portfolio-section .title,
+    .contact-section .title {
+        font-size: 2em;
+        margin-bottom: 30px;
+    }
+
+    .portfolio-section .content { 
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .portfolio-section .card,
+    .contact-section .card {
+        width: 100%; 
+        max-width: 350px;
+    }
+
+    .footer {
+        padding: 15px 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer p {
+        margin-bottom: 10px;
+    }
+}
+
+
+/* Smaller phones (iPhone 3GS width and similar) */
+@media (max-width: 641px) {
+    body {
+        font-size: 14px; 
+    }
+
+    header {
+        padding: 8px 15px;
+    }
+
+    .logo {
+        font-size: 1.8em;
+    }
+
+    .menu-toggle {
+        font-size: 2em;
+    }
+
+    .main-section {
+        padding-top: 70px; 
+    }
+
+    .main-section h2 {
+        font-size: 1.2em;
+    }
+
+    .main-section h2 span {
+        font-size: 2em;
+        letter-spacing: -2px;
+    }
+
+    .main-section h3 {
+        font-size: 1em;
+    }
+
+    .main-btn {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+
+    .social-icons a {
+        font-size: 1.8em;
+    }
+
+    .portfolio-section,
+    .contact-section {
+        padding: 40px 15px;
+    }
+
+    .portfolio-section .title,
+    .contact-section .title {
+        font-size: 1.8em;
+        margin-bottom: 25px;
+    }
+}
+
+/* Very small screens (like old feature phones, or narrow viewports) */
+@media (max-width: 300px) {
+    body {
+        font-size: 12px;
+    }
+    header {
+        padding: 5px 10px;
+    }
+    .logo {
+        font-size: 1.5em;
+    }
+    .menu-toggle {
+        font-size: 1.8em;
+    }
+    .main-section {
+        padding-top: 60px;
+    }
+    .main-section h2 {
+        font-size: 1em;
+    }
+    .main-section h2 span {
+        font-size: 1.6em;
+        letter-spacing: -1px;
+    }
+    .main-section h3 {
+        font-size: 0.9em;
+    }
+    .main-btn {
+        padding: 8px 15px;
+        font-size: 0.8em;
+    }
+    .social-icons a {
+        font-size: 1.5em;
+    }
+    .portfolio-section,
+    .contact-section {
+        padding: 30px 10px;
+    }
+    .portfolio-section .title,
+    .contact-section .title {
+        font-size: 1.5em;
+        margin-bottom: 20px;
+    }
+}
+
+/*Finished!*/

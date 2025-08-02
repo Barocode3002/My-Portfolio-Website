@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <link rel="stylesheet" href="/styles/contactme.css">
+    <title>Let's work together!</title>
+</head>
+<body>
+    <header>
+        <a href="../index.html" class="logo">Mohssen.</a>
+        
+        <!-- menu toggle button (visible on mobile) -->
+        <button class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="navigation" id="main-navigation">
+            <a href="/pages/about.html">About</a>
+            <a href="/pages/portfolio.html">Portfolio</a>
+            <a href="/pages/contactme.html">Contact me</a>
+        </nav>
+    </header>
+    
+    <section class="con-cards">
+        <div class="cards">
+            <h2 class="title">Let's Work Together!</h2>
+            <div class="content">
+                <div class="card">
+                    <div class="con-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div class="con-info">
+                        <h3>Email</h3>
+                        <p>mohsen.m.barokha@gmail.com</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="con-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="con-info">
+                        <h3>Phone</h3>
+                        <p>+20 1211162791</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="con-icon">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <div class="con-info">
+                        <h3>WhatsApp Business</h3>
+                        <p>+20 1559578248</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact">
+        <h2 class="title">Message Me!</h2>
+        <div class="content">
+            <form action="https://formsubmit.co/mohsen.m.barokha@gmail.com" method="POST">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="e.g. Mohamed Mahmoud" required>
+                <br><br>
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="e.g. mohamed@example.com" required>
+                <br><br>
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="5" placeholder="Type here..." required></textarea>
+                <br><br>
+                <button class="submit-btn"type="submit" value="Submit">Submit</button>
+            </form>
+            
+        </div>
+
+    </section>
+    
+    <footer class="footer">
+        <p>&copy; 2025 Mohssen. All rights reserved.</p>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/mohssenmohammedbarokha" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/mohssenbarokha" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram/mohssenmbarokha" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/message/34RWOS7SK6CWL1" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </footer>
+    <script src="../script.js" defer></script>
+</body>
+</html>
