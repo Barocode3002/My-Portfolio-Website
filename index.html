@@ -3,27 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Corrected CSS path for common local setups -->
-    <link rel="stylesheet" href="styles/style.css"> 
+    <meta name="description" content="Mohssen's Portfolio - Front-End Developer">
+    <!-- Updated stylesheet path -->
+    <link rel="stylesheet" href="./styles/style.css"> 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
     
     <title>Surface of Me!</title>
 </head>
 <body>
     <header>
-        <a href="index.html" class="logo">Mohssen.</a>
+        <div class="header-content">
+            <a href="index.html" class="logo">Mohssen.</a>
+            
+            <!-- Main navigation -->
+            <nav class="navigation" id="main-navigation">
+                <a href="pages/about.html"><i class="fas fa-user"></i> About</a>
+                <a href="pages/portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a>
+                <a href="pages/contactme.html"><i class="fas fa-envelope"></i> Contact me</a>
+            </nav>
+            
+            <!-- Hamburger menu toggle button (visible on mobile) -->
+            <button class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
         
-        <!-- Hamburger menu toggle button (visible on mobile) -->
-        <button class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <!-- Main navigation with ID for JS targeting -->
-        <nav class="navigation" id="main-navigation">
-            <a href="/pages/about.html">About</a>
-            <a href="/pages/portfolio.html">Portfolio</a>
-            <a href="/pages/contactme.html">Contact me</a>
-        </nav>
+        <!-- Menu overlay (hidden by default) -->
+        <div class="menu-overlay"></div>
     </header>
     
     <!--The main section-->

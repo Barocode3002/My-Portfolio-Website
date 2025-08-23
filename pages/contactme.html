@@ -4,25 +4,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
-    <link rel="stylesheet" href="/styles/contactme.css">
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/contactme.css">
     <title>Let's work together!</title>
 </head>
 <body>
     <header>
-        <a href="../index.html" class="logo">Mohssen.</a>
+        <div class="header-content">
+            <a href="../index.html" class="logo">Mohssen.</a>
+            
+            <!-- Main navigation -->
+            <nav class="navigation" id="main-navigation">
+                <a href="./about.html"><i class="fas fa-user"></i> About</a>
+                <a href="./portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a>
+                <a href="./contactme.html"><i class="fas fa-envelope"></i> Contact me</a>
+            </nav>
+            
+            <!-- Hamburger menu toggle button (visible on mobile) -->
+            <button class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
         
-        <!-- menu toggle button (visible on mobile) -->
-        <button class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">
-            <i class="fas fa-bars"></i>
-        </button>
-
-        <nav class="navigation" id="main-navigation">
-            <a href="/pages/about.html">About</a>
-            <a href="/pages/portfolio.html">Portfolio</a>
-            <a href="/pages/contactme.html">Contact me</a>
-        </nav>
-    </header>
-    
+        <!-- Menu overlay (hidden by default) -->
+        <div class="menu-overlay"></div>
+    </header>    
     <section class="con-cards">
         <div class="cards">
             <h2 class="title">Let's Work Together!</h2>
@@ -70,7 +76,7 @@
                 <label for="message">Message:</label>
                 <textarea id="message" name="message" rows="5" placeholder="Type here..." required></textarea>
                 <br><br>
-                <button class="submit-btn"type="submit" value="Submit">Submit</button>
+                <button class="submit-button" type="submit" value="Submit">Submit</button>
             </form>
             
         </div>
@@ -80,10 +86,10 @@
     <footer class="footer">
         <p>&copy; 2025 Mohssen. All rights reserved.</p>
         <div class="social-icons">
-            <a href="https://www.facebook.com/mohssenmohammedbarokha" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-            <a href="https://www.linkedin.com/in/mohssenbarokha" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://www.instagram/mohssenmbarokha" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://wa.me/message/34RWOS7SK6CWL1" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/mohssenmohammedbarokha" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/mohssenbarokha" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/mohssenmbarokha" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/message/34RWOS7SK6CWL1" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
     </footer>
     <script src="../script.js" defer></script>

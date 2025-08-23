@@ -3,27 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/styles/aboutstyle.css">
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/aboutstyle.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
     <title>About Me!</title>
 </head>
 <body>
     <header>
-        <a href="../index.html" class="logo">Mohssen.</a>
-        <button class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">
-            <i class="fas fa-bars"></i>
-        </button>
-        <nav class="navigation" id="main-navigation">
-            <a href="/pages/about.html">About</a>
-            <a href="/pages/portfolio.html">Portfolio</a>
-            <a href="/pages/contactme.html">Contact me</a>
-        </nav>
+        <div class="header-content">
+            <a href="../index.html" class="logo">Mohssen.</a>
+            
+            <!-- Main navigation -->
+            <nav class="navigation" id="main-navigation">
+                <a href="./about.html"><i class="fas fa-user"></i> About</a>
+                <a href="./portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a>
+                <a href="./contactme.html"><i class="fas fa-envelope"></i> Contact me</a>
+            </nav>
+            
+            <!-- Hamburger menu toggle button (visible on mobile) -->
+            <button class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+        
+        <!-- Menu overlay (hidden by default) -->
+        <div class="menu-overlay"></div>
     </header>
     <!--About Me!-->
     <section class="info">
             <div class="card">
                 <h3 class="title">Bio</h3>
-                <p>I'm Mohssen M. Barokha, an ambitious Egyptian developer born on May 5, 2010. Despite my young age, I've dedicated myself to mastering web development, demonstrating exceptional technical aptitude and professional maturity beyond my years. My journey in technology began at 11 years old, and I've since cultivated a deep expertise in creating responsive, accessible, and high-performance web applications that meet modern industry standards.</p>
+                <p>I'm Mohssen M. Barokha, an ambitious Egyptian developer born on May 5, 2010. Despite my young age, I've dedicated myself to mastering web development, demonstrating strong technical aptitude and professional maturity. My journey in technology began at 11 years old, and I've cultivated a deep expertise in creating responsive, accessible, and high-performance web applications that meet modern industry standards.</p>
             </div>
     </section>
             <!--My Experience Section-->
@@ -38,7 +48,7 @@
             <div class="card">
                 <h3 class="title">Certifications</h3>
                 <p>I earned my certification from Egypt's prestigious Information Technology Institute (ITI) in August 2023, completing an intensive program in modern web technologies. Currently, I'm pursuing an advanced Front-End Web Development certification focusing on React best practices, performance optimization, and accessibility standards. My continuous learning includes staying updated with ECMAScript specifications, Web Components, and Progressive Web Apps (PWAs) to deliver cutting-edge solutions.</p>
-                <a href="/pages/portfolio.html/#certificates" class="main-btn">See my certificates</a>
+                <a href="portfolio.html#certificates" class="main-btn">See My Certificates</a>
     </div>
     </section>
     <section class="value">
@@ -49,10 +59,10 @@
     <footer class="footer">
         <p>&copy; 2025 Mohssen. All rights reserved.</p>
         <div class="social-icons">
-            <a href="https://www.facebook.com/mohssenmohammedbarokha" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-            <a href="https://www.linkedin.com/in/mohssenbarokha" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://www.instagram/mohssenmbarokha" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://wa.me/message/34RWOS7SK6CWL1" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/mohssenmohammedbarokha" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/mohssenbarokha" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/mohssenmbarokha" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/message/34RWOS7SK6CWL1" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
     </footer>
     <script src="../script.js" defer></script>

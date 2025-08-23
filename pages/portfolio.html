@@ -4,100 +4,112 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
-    <link rel="stylesheet" href="/styles/portfolio.css"> 
+    <link rel="stylesheet" href="../styles/style.css">
+    <link rel="stylesheet" href="../styles/portfolio.css"> 
     <title>Portfolio and Services I present</title>
 </head>
 <body>
+    <!-- Header -->
     <header>
-        <a href="../index.html" class="logo">Mohssen.</a>
-        <button class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">
-            <i class="fas fa-bars"></i>
-        </button>
-        <nav class="navigation" id="main-navigation">
-            <a href="/pages/about.html">About</a>
-            <a href="/pages/portfolio.html">Portfolio</a>
-            <a href="/pages/contactme.html">Contact me</a>
-        </nav>
+        <div class="header-content">
+            <a href="../index.html" class="logo">Mohssen.</a>
+            <nav class="navigation" id="main-navigation">
+                <a href="./about.html"><i class="fas fa-user"></i> About</a>
+                <a href="./portfolio.html"><i class="fas fa-briefcase"></i> Portfolio</a>
+                <a href="./contactme.html"><i class="fas fa-envelope"></i> Contact me</a>
+            </nav>
+            <button class="menu-toggle" aria-controls="main-navigation" aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
     </header>
 
+    <!-- Portfolio Section -->
     <section class="portfolio-overview">
-        <div class="cards" id="portfolio">
-            <h2 class="title">Portfolio and Services</h2>
-            <div class="content">
-                <div class="card">
-                    <div class="icon">
-                        <i class="fa-solid fa-code"></i>
-                        <i class="fa-brands fa-html5"></i>
-                        <i class="fa-brands fa-css3-alt"></i>
-                        <i class="fa-brands fa-js"></i>
-                    </div>
-                    <div class="info">
-                        <h3>Web Development</h3>
-                        <p>Specializing in creating modern, responsive, and user-friendly web applications using the latest front-end technologies.</p>
-                    </div>
+        <h2 class="title">Portfolio and Services</h2>
+        <p class="subtitle">
+            Explore my latest projects and the services I offer as a passionate developer.
+        </p>
+        <div class="content">
+            <div class="card" aria-label="Web Development Service">
+                <div class="icon">
+                    <i class="fa-solid fa-code"></i>
+                    <i class="fa-brands fa-html5"></i>
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <i class="fa-brands fa-js"></i>
                 </div>
-                <div class="card">
-                    <div class="icon">
-                        <i class="fa-solid fa-mobile-screen"></i>
-                        <i class="fa-brands fa-react"></i>
-                    </div>
-                    <div class="info">
-                        <h3>Mobile Development</h3>
-                        <p>Building cross-platform mobile applications with React Native for seamless user experiences on iOS and Android devices.</p>
-                    </div>
+                <div class="info">
+                    <h3>Web Development</h3>
+                    <p>Modern, responsive, and accessible websites using the latest front-end technologies. I focus on performance, usability, and clean code.</p>
                 </div>
-                <div class="card">
-                    <div class="icon">
-                        <i class="fa-solid fa-paintbrush"></i> 
-                        <i class="fa-solid fa-bezier-curve"></i>
-                    </div>
-                    <div class="info">
-                        <h3>Designing</h3>
-                        <p>I focus on creating visually stunning and highly intuitive Front-End Designs. My meticulous approach ensures every interface is not only beautiful but also responsive, performant, and delivers an exceptional user experience.</p>
-                    </div>
+            </div>
+            <div class="card" aria-label="Mobile Development Service">
+                <div class="icon">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <i class="fa-brands fa-react"></i>
                 </div>
-            </div> 
-        </div>
+                <div class="info">
+                    <h3>Mobile Development</h3>
+                    <p>Cross-platform mobile apps with React Native, delivering seamless experiences on both iOS and Android devices.</p>
+                </div>
+            </div>
+            <div class="card" aria-label="Design Service">
+                <div class="icon">
+                    <i class="fa-solid fa-paintbrush"></i> 
+                    <i class="fa-solid fa-bezier-curve"></i>
+                </div>
+                <div class="info">
+                    <h3>UI/UX Design</h3>
+                    <p>Visually stunning and intuitive interfaces. I ensure every design is user-centered, responsive, and memorable.</p>
+                </div>
+            </div>
+        </div> 
     </section>
 
+    <hr style="margin:40px auto;max-width:900px;border:0;border-top:1.5px solid #eee;">
+
+    <!-- Projects Section -->
     <section class="projects">
         <div class="project-slider-wrapper">
-            <h2 class="title">#1 Project (BChat App)</h2>
-            <p class="project-description">BChat is an Application Implemented by Mohssen M.Barokha in 30, July, 2023 but not published for today</p>
+            <h2 class="title">Featured Project: <span style="color:#f20000;">BChat App</span></h2>
+            <p class="project-description">
+                <strong>BChat</strong> is a modern messaging app designed and developed by Mohssen M. Barokha (July 2023). <br>
+                <span style="color:#888;font-size:0.95em;">*Currently not published*</span>
+            </p>
             
             <div class="slider-container">
                 <div class="slides">
-                    <div class="slide-item fade">
-                        <img src="/assets/(A) BChatLogo.jpeg" alt="BChat Application Logo">
-                        <div class="caption">The BChat Logo</div>
+                    <div class="slide-item fade active">
+                        <img src="../assets/(A) BChatLogo.jpeg" alt="BChat Application Logo">
+                        <div class="caption"><h3>The BChat Logo</h3></div>
                     </div>
                     <div class="slide-item fade">
-                        <img src="/assets/(B) BChatSplash.jpeg" alt="BChat App Splash Screen">
-                        <div class="caption">The BChat Splash Screen</div>
+                        <img src="../assets/(B) BChatSplash.jpeg" alt="BChat App Splash Screen">
+                        <div class="caption"><h3>The BChat Splash Screen</h3></div>
                     </div>
                     <div class="slide-item fade">
-                        <img src="/assets/(C) BChatSignUpPage.jpeg" alt="BChat App SignUp Page">
-                        <div class="caption">The BChat SignUp Page</div>
+                        <img src="../assets/(C) BChatSignUpPage.jpeg" alt="BChat App Sign-Up Page">
+                        <div class="caption"><h3>The BChat SignUp Page</h3></div>
                     </div>
                     <div class="slide-item fade">
-                        <img src="/assets/(D) BChatChatsScreenList.jpeg" alt="BChat Chats Screen List">
-                        <div class="caption">The BChat Chats Screen Page</div>
+                        <img src="../assets/(D) BChatChatsScreenList.jpeg" alt="BChat Chats Screen List">
+                        <div class="caption"><h3>The BChat Chats Screen Page</h3></div>
                     </div>
                     <div class="slide-item fade">
-                        <img src="/assets/(E) BChatChatScreen.jpeg" alt="BChat Chat Screen">
-                        <div class="caption">The BChat Chat Screen</div>
+                        <img src="../assets/(E) BChatChatScreen.jpeg" alt="BChat Chat Screen">
+                        <div class="caption"><h3>The BChat Chat Screen</h3></div>
                     </div>
                     <div class="slide-item fade">
-                        <img src="/assets/(F) BChatCallList.jpeg" alt="BChat Call Screen Page">
-                        <div class="caption">The BChat Calls List Page</div>
+                        <img src="../assets/(F) BChatCallList.jpeg" alt="BChat Calls List Page">
+                        <div class="caption"><h3>The BChat Calls List Page</h3></div>
                     </div>
                     <div class="slide-item fade">
-                        <img src="/assets/(G) BChatCallScreen.jpeg" alt="BChat Call Screen">
-                        <div class="caption">The BChat Call Screen</div>
+                        <img src="../assets/(G) BChatCallScreen.jpeg" alt="BChat Call Screen">
+                        <div class="caption"><h3>The BChat Call Screen</h3></div>
                     </div>
                     <div class="slide-item fade">
-                        <img src="/assets/(H) BChatStoriesPage.jpeg" alt="BChat BMemo Screen">
-                        <div class="caption">The BChat Stories (BMemo) Page</div>
+                        <img src="../assets/(H) BChatStoriesPage.jpeg" alt="BChat Stories (BMemo) Screen">
+                        <div class="caption"><h3>The BChat Stories (BMemo) Page</h3></div>
                     </div>
                 </div>
 
@@ -105,68 +117,103 @@
                 <a class="next">&#10095;</a> 
 
                 <div class="dots-container">
-                    <span class="dot" data-slide-index="1"></span>
-                    <span class="dot" data-slide-index="2"></span>
-                    <span class="dot" data-slide-index="3"></span>
-                    <span class="dot" data-slide-index="4"></span>
-                    <span class="dot" data-slide-index="5"></span>
-                    <span class="dot" data-slide-index="6"></span>
-                    <span class="dot" data-slide-index="7"></span>
-                    <span class="dot" data-slide-index="8"></span>
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
                 </div>
             </div>
         </div>
+        <center>
+            <div class="see-all-btn">
+                <a href="https://github.com/Barocode3002" aria-label="See all projects">See All Projects</a>
+            </div>
+        </center>
     </section>
 
+    <hr style="margin:40px auto;max-width:900px;border:0;border-top:1.5px solid #eee;">
+
+    <!-- Certificates Section -->
     <section class="certificates" id="certificates">
-        <div class="certifcates-slider-wrapper">
-            <h2 class="title">#1 Certificate (ITI) </h2>
-            <p class="certificates-description">The First certificate I took from ITI (Information Technology Institute) in the AI camp Aug, 2023 </p>
+        <div class="certificates-slider-wrapper">
+            <h2 class="title">Certificates</h2>
+            <p class="certificates-description">
+                My achievements and certifications in web and software development.
+            </p>
             
             <div class="slider-container">
                 <div class="slides">
-                    <div class="slide-item fade">
-                        <img src="/assets/iti certificate.jpeg" alt="ITI AI certificate">
-                        <div class="caption">AI Camp Certification - ITI</div>
+                    <div class="slide-item fade active">
+                        <img src="../assets/iti certificate.jpeg" alt="ITI AI certificate">
+                        <div class="caption"><h3>AI Camp Certification - ITI</h3></div>
                     </div>
-                    <div class="slides">
-                        <div class="slide-item fade">
-                            <img src="/assets/iti certificate.jpeg" alt="ITI AI certificate">
-                            <div class="caption">AI Camp Certification - ITI</div>
-                        </div>
-                        <div class="slides">
-                            <div class="slide-item fade">
-                                <img src="/assets/iti certificate.jpeg" alt="ITI AI certificate">
-                                <div class="caption">AI Camp Certification - ITI</div>
-                            </div>
+                    <div class="slide-item fade">
+                        <img src="../assets/Front End with React Certification-1.png" alt="Front-End with React Certification">
+                        <div class="caption"><h3>Front-End Engineering with React.js</h3></div>
+                    </div>
                 </div>
 
                 <a class="prev">&#10094;</a> 
                 <a class="next">&#10095;</a>
 
                 <div class="dots-container">
-                    <span class="dot" data-slide-index="1"></span>
-                    <span class="dot" data-slide-index="2"></span>
-                    <span class="dot" data-slide-index="3"></span>
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
                 </div>
             </div>
+        </div>
     </section>
 
-    <section class="under-construction">
-        <h2 class="title">Still many of projects under-construction, and upcoming projects 🔥</h2>
-    </section>
+    <!-- Enhanced Full-Screen Modal -->
+    <div id="fullscreenModal" class="fullscreen-modal">
+        <div class="modal-container">
+            <button class="modal-close" aria-label="Close modal">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-counter">
+                <span id="modalCounter">1 / 5</span>
+            </div>
 
-    <section class="contact"></section>
+            <div class="modal-image-wrapper">
+                <div class="modal-loading" id="modalLoading"></div>
+                <img id="fullscreenImage" class="modal-image" src="" alt="">
+                
+                <button class="modal-nav modal-prev" aria-label="Previous image">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="modal-nav modal-next" aria-label="Next image">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+
+            <div class="modal-info">
+                <h3 class="modal-title" id="modalTitle">Image Title</h3>
+                <p class="modal-subtitle" id="modalSubtitle">Part of BChat App Project</p>
+            </div>
+
+            <div class="keyboard-hint">
+                Use ← → keys to navigate • ESC to close • Click outside to close
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
     <footer class="footer">
         <p>&copy; 2025 Mohssen. All rights reserved.</p>
         <div class="social-icons">
-            <a href="https://www.facebook.com/mohssenmohammedbarokha" target="_blank"><i class="fa-brands fa-facebook"></i></a>
-            <a href="https://www.linkedin.com/in/mohssenbarokha" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-            <a href="https://www.instagram/mohssenmbarokha" target="_blank"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://wa.me/message/34RWOS7SK6CWL1" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/mohssenmohammedbarokha" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/mohssenbarokha" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/mohssenmbarokha" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://wa.me/message/34RWOS7SK6CWL1" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i></a>
         </div>
     </footer>
-    <script src="/pages/functions/script.js" defer></script> 
+
+    <script src="functions/script.js" defer></script> 
     <script src="../script.js" defer></script>
 </body>
 </html>
